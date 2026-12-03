@@ -1,8 +1,6 @@
 {
-  "appId": "com.appforge.controledevendassorvetespararegistr",
-  "appName": "Controle de Vendas Sorvetes para registr",
+  "appId": "com.danielsolvetes.app",
+  "appName": "Daniel Solvetes",
   "webDir": "www",
-  "server": {
-    "androidScheme": "https"
-  }
+  "androidScheme": "https"
 }

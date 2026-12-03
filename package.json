@@ -1,7 +1,12 @@
 {
-  "name": "controle-de-vendas-sorvetes-para-registr",
+  "name": "daniel-solvetes",
   "version": "1.0.0",
   "private": true,
+  "description": "Gerenciamento de estoque, cardapio e vendas para Daniel Solvetes",
+  "scripts": {
+    "android:sync": "cap sync android",
+    "android:open": "cap open android"
+  },
   "dependencies": {
     "@capacitor/android": "^8.0.0",
     "@capacitor/core": "^8.0.0"

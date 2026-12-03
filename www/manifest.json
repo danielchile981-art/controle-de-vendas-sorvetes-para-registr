@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Daniel Solvetes",
+  "short_name": "Daniel",
+  "description": "Gerenciamento de estoque, cardápio, vendas e relatórios.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0d14",
+  "theme_color": "#0b0d14",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
