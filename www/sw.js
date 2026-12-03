@@ -1,4 +1,4 @@
-const CACHE = "daniel-solvetes-v1";
+const CACHE = "daniel-solvetes-v3";
 const FILES = ["./", "./index.html", "./manifest.json", "./icon.svg"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)));

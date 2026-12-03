@@ -5,7 +5,9 @@ Aplicativo Android para gerenciar estoque, cardápio, vendas e relatórios em um
 ## Recursos
 
 - Cadastro e edição de produtos, categorias, quantidades, preços e estoque mínimo.
-- Registro e edição de vendas com itens e formas de pagamento.
+- Listas editáveis de sabores de sorvete, sabores de bebidas e coberturas, associadas aos produtos e às vendas.
+- Cadastro manual e edição de formas de pagamento, com taxa de máquina configurável para cartão.
+- Registro e edição de vendas com sabor, coberturas, taxa descontada e valor líquido exibido nos relatórios.
 - Relatórios por período, faturamento, ticket médio e produtos vendidos.
 - Exportação CSV e backup/restauração JSON.
 - Armazenamento local no aparelho; os dados não são enviados a um servidor.
